@@ -1,0 +1,778 @@
+{
+  "jobs": [
+    {
+      "id": "1",
+      "image": "/house-keeping.avif",
+      "title": "House Cleaner",
+      "category": "House Keeping",
+      "salary": "15,000/month",
+      "shift": "Morning",
+      "description": "Perform house keeping duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "2",
+      "image": "/laundry.png",
+      "title": "Laundry Assistant",
+      "category": "Laundry",
+      "salary": "16,000/month",
+      "shift": "Morning",
+      "description": "Perform laundry duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "3",
+      "image": "/electrician.png",
+      "title": "Residential Electrician",
+      "category": "Electrician",
+      "salary": "24,000/month",
+      "shift": "Day",
+      "description": "Perform electrician duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "4",
+      "image": "/cooking-assistant.png",
+      "title": "Kitchen Helper",
+      "category": "Cooking Assistant",
+      "salary": "18,000/month",
+      "shift": "Morning",
+      "description": "Perform cooking assistant duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "5",
+      "image": "/guard.png",
+      "title": "Residential Security Guard",
+      "category": "Security Guard",
+      "salary": "20,000/month",
+      "shift": "Day",
+      "description": "Perform security guard duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "6",
+      "image": "/dish-washing.png",
+      "title": "Dishwasher",
+      "category": "Dishwashing",
+      "salary": "15,500/month",
+      "shift": "Morning",
+      "description": "Perform dishwashing duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "7",
+      "image": "/embroidery.png",
+      "title": "Hand Embroidery Worker",
+      "category": "Embroidery",
+      "salary": "18,000/month",
+      "shift": "Morning",
+      "description": "Perform embroidery duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "8",
+      "image": "/house-keeping.avif",
+      "title": "Office Housekeeper",
+      "category": "House Keeping",
+      "salary": "16,500/month",
+      "shift": "Day",
+      "description": "Perform house keeping duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "9",
+      "image": "/laundry.png",
+      "title": "Laundry Operator",
+      "category": "Laundry",
+      "salary": "18,000/month",
+      "shift": "Day",
+      "description": "Perform laundry duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "10",
+      "image": "/electrician.png",
+      "title": "Maintenance Electrician",
+      "category": "Electrician",
+      "salary": "25,000/month",
+      "shift": "Morning",
+      "description": "Perform electrician duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "11",
+      "image": "/cooking-assistant.png",
+      "title": "Home Cook Assistant",
+      "category": "Cooking Assistant",
+      "salary": "19,500/month",
+      "shift": "Day",
+      "description": "Perform cooking assistant duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "12",
+      "image": "/guard.png",
+      "title": "Office Security Guard",
+      "category": "Security Guard",
+      "salary": "21,500/month",
+      "shift": "Night",
+      "description": "Perform security guard duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "13",
+      "image": "/dish-washing.png",
+      "title": "Restaurant Dishwasher",
+      "category": "Dishwashing",
+      "salary": "16,500/month",
+      "shift": "Evening",
+      "description": "Perform dishwashing duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "14",
+      "image": "/embroidery.png",
+      "title": "Embroidery Machine Operator",
+      "category": "Embroidery",
+      "salary": "22,000/month",
+      "shift": "Day",
+      "description": "Perform embroidery duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "15",
+      "image": "/house-keeping.avif",
+      "title": "Apartment Cleaner",
+      "category": "House Keeping",
+      "salary": "17,000/month",
+      "shift": "Morning",
+      "description": "Perform house keeping duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "16",
+      "image": "/guard.png",
+      "title": "Mall Security Guard",
+      "category": "Security Guard",
+      "salary": "23,000/month",
+      "shift": "Rotational",
+      "description": "Perform security guard duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "17",
+      "image": "/embroidery.png",
+      "title": "Textile Embroidery Assistant",
+      "category": "Embroidery",
+      "salary": "20,000/month",
+      "shift": "Morning",
+      "description": "Perform embroidery duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "18",
+      "image": "/laundry.png",
+      "title": "Hotel Laundry Staff",
+      "category": "Laundry",
+      "salary": "17,500/month",
+      "shift": "Night",
+      "description": "Perform laundry duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "19",
+      "image": "/house-keeping.avif",
+      "title": "Hotel Housekeeping Staff",
+      "category": "House Keeping",
+      "salary": "19,000/month",
+      "shift": "Rotational",
+      "description": "Perform house keeping duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "20",
+      "image": "/electrician.png",
+      "title": "Industrial Electrician",
+      "category": "Electrician",
+      "salary": "30,000/month",
+      "shift": "Rotational",
+      "description": "Perform electrician duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "21",
+      "image": "/dish-washing.png",
+      "title": "Hotel Dishwashing Staff",
+      "category": "Dishwashing",
+      "salary": "17,000/month",
+      "shift": "Day",
+      "description": "Perform dishwashing duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "22",
+      "image": "/cooking-assistant.png",
+      "title": "Restaurant Kitchen Helper",
+      "category": "Cooking Assistant",
+      "salary": "20,000/month",
+      "shift": "Evening",
+      "description": "Perform cooking assistant duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "23",
+      "image": "/laundry.png",
+      "title": "Dry Cleaning Assistant",
+      "category": "Laundry",
+      "salary": "19,000/month",
+      "shift": "Day",
+      "description": "Perform laundry duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "24",
+      "image": "/embroidery.png",
+      "title": "Fashion Embroidery Designer",
+      "category": "Embroidery",
+      "salary": "25,000/month",
+      "shift": "Day",
+      "description": "Perform embroidery duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "25",
+      "image": "/house-keeping.avif",
+      "title": "Villa Housekeeper",
+      "category": "House Keeping",
+      "salary": "18,500/month",
+      "shift": "Day",
+      "description": "Perform house keeping duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "26",
+      "image": "/house-keeping.avif",
+      "title": "House Cleaner",
+      "category": "House Keeping",
+      "salary": "15,000/month",
+      "shift": "Morning",
+      "description": "Perform house keeping duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "27",
+      "image": "/laundry.png",
+      "title": "Laundry Assistant",
+      "category": "Laundry",
+      "salary": "16,000/month",
+      "shift": "Morning",
+      "description": "Perform laundry duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "28",
+      "image": "/electrician.png",
+      "title": "Residential Electrician",
+      "category": "Electrician",
+      "salary": "24,000/month",
+      "shift": "Day",
+      "description": "Perform electrician duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "29",
+      "image": "/cooking-assistant.png",
+      "title": "Kitchen Helper",
+      "category": "Cooking Assistant",
+      "salary": "18,000/month",
+      "shift": "Morning",
+      "description": "Perform cooking assistant duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "30",
+      "image": "/guard.png",
+      "title": "Residential Security Guard",
+      "category": "Security Guard",
+      "salary": "20,000/month",
+      "shift": "Day",
+      "description": "Perform security guard duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "31",
+      "image": "/guard.png",
+      "title": "Mall Security Guard",
+      "category": "Security Guard",
+      "salary": "23,000/month",
+      "shift": "Rotational",
+      "description": "Perform security guard duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "32",
+      "image": "/embroidery.png",
+      "title": "Textile Embroidery Assistant",
+      "category": "Embroidery",
+      "salary": "20,000/month",
+      "shift": "Morning",
+      "description": "Perform embroidery duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "33",
+      "image": "/laundry.png",
+      "title": "Hotel Laundry Staff",
+      "category": "Laundry",
+      "salary": "17,500/month",
+      "shift": "Night",
+      "description": "Perform laundry duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "34",
+      "image": "/house-keeping.avif",
+      "title": "Hotel Housekeeping Staff",
+      "category": "House Keeping",
+      "salary": "19,000/month",
+      "shift": "Rotational",
+      "description": "Clean assigned areas, maintain hygiene, use cleaning supplies safely, report maintenance issues, follow schedules, and ensure neat, welcoming environments daily.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "35",
+      "image": "/electrician.png",
+      "title": "Industrial Electrician",
+      "category": "Electrician",
+      "salary": "30,000/month",
+      "shift": "Rotational",
+      "description": "Perform electrician duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "36",
+      "image": "/dish-washing.png",
+      "title": "Hotel Dishwashing Staff",
+      "category": "Dishwashing",
+      "salary": "17,000/month",
+      "shift": "Day",
+      "description": "Perform dishwashing duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "37",
+      "image": "/cooking-assistant.png",
+      "title": "Restaurant Kitchen Helper",
+      "category": "Cooking Assistant",
+      "salary": "20,000/month",
+      "shift": "Evening",
+      "description": "Perform cooking assistant duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "38",
+      "image": "/laundry.png",
+      "title": "Dry Cleaning Assistant",
+      "category": "Laundry",
+      "salary": "19,000/month",
+      "shift": "Day",
+      "description": "Clean assigned areas, maintain hygiene, use cleaning supplies safely, report maintenance issues, follow schedules, and ensure neat, welcoming environments daily.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "39",
+      "image": "/embroidery.png",
+      "title": "Fashion Embroidery Designer",
+      "category": "Embroidery",
+      "salary": "25,000/month",
+      "shift": "Day",
+      "description": "Perform embroidery duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "40",
+      "image": "/house-keeping.avif",
+      "title": "Villa Housekeeper",
+      "category": "House Keeping",
+      "salary": "18,500/month",
+      "shift": "Day",
+      "description": "Clean assigned areas, maintain hygiene, use cleaning supplies safely, report maintenance issues, follow schedules, and ensure neat, welcoming environments daily.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "41",
+      "image": "/electrician.png",
+      "title": "Building Electrician",
+      "category": "Electrician",
+      "salary": "27,000/month",
+      "shift": "Day",
+      "description": "Perform electrician duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "42",
+      "image": "/guard.png",
+      "title": "Hospital Security Guard",
+      "category": "Security Guard",
+      "salary": "22,000/month",
+      "shift": "Day",
+      "description": "Perform security guard duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "43",
+      "image": "/dish-washing.png",
+      "title": "Kitchen Utility Worker",
+      "category": "Dishwashing",
+      "salary": "16,000/month",
+      "shift": "Morning",
+      "description": "Perform dishwashing duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "44",
+      "image": "/cooking-assistant.png",
+      "title": "Canteen Assistant",
+      "category": "Cooking Assistant",
+      "salary": "18,500/month",
+      "shift": "Morning",
+      "description": "Perform cooking assistant duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "45",
+      "image": "/laundry.png",
+      "title": "Laundry Supervisor",
+      "category": "Laundry",
+      "salary": "22,000/month",
+      "shift": "Morning",
+      "description": "Perform laundry duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "46",
+      "image": "/embroidery.png",
+      "title": "Embroidery Finishing Staff",
+      "category": "Embroidery",
+      "salary": "19,500/month",
+      "shift": "Evening",
+      "description": "Perform embroidery duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "47",
+      "image": "/house-keeping.avif",
+      "title": "Deep Cleaning Housekeeper",
+      "category": "House Keeping",
+      "salary": "18,500/month",
+      "shift": "Morning",
+      "description": "Clean assigned areas, maintain hygiene, use cleaning supplies safely, report maintenance issues, follow schedules, and ensure neat, welcoming environments daily.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "48",
+      "image": "/electrician.png",
+      "title": "Commercial Electrician",
+      "category": "Electrician",
+      "salary": "29,000/month",
+      "shift": "Day",
+      "description": "Perform electrician duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "49",
+      "image": "/guard.png",
+      "title": "Apartment Security Guard",
+      "category": "Security Guard",
+      "salary": "20,500/month",
+      "shift": "Night",
+      "description": "Perform security guard duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "50",
+      "image": "/cooking-assistant.png",
+      "title": "Food Preparation Assistant",
+      "category": "Cooking Assistant",
+      "salary": "21,000/month",
+      "shift": "Day",
+      "description": "Perform cooking assistant duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "51",
+      "image": "/dish-washing.png",
+      "title": "Cafeteria Dishwasher",
+      "category": "Dishwashing",
+      "salary": "17,500/month",
+      "shift": "Day",
+      "description": "Perform dishwashing duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "52",
+      "image": "/embroidery.png",
+      "title": "Embroidery Quality Checker",
+      "category": "Embroidery",
+      "salary": "21,000/month",
+      "shift": "Morning",
+      "description": "Perform embroidery duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "53",
+      "image": "/laundry.png",
+      "title": "Laundry Folding Assistant",
+      "category": "Laundry",
+      "salary": "16,500/month",
+      "shift": "Morning",
+      "description": "Perform laundry duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "54",
+      "image": "/house-keeping.avif",
+      "title": "Office Cleaning Executive",
+      "category": "House Keeping",
+      "salary": "17,000/month",
+      "shift": "Day",
+      "description": "Clean assigned areas, maintain hygiene, use cleaning supplies safely, report maintenance issues, follow schedules, and ensure neat, welcoming environments daily.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "55",
+      "image": "/electrician.png",
+      "title": "Solar Panel Electrician",
+      "category": "Electrician",
+      "salary": "31,000/month",
+      "shift": "Morning",
+      "description": "Perform electrician duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "56",
+      "image": "/guard.png",
+      "title": "Office Security Guard",
+      "category": "Security Guard",
+      "salary": "21,500/month",
+      "shift": "Night",
+      "description": "Perform security guard duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "57",
+      "image": "/cooking-assistant.png",
+      "title": "Assistant Cook",
+      "category": "Cooking Assistant",
+      "salary": "20,000/month",
+      "shift": "Morning",
+      "description": "Perform cooking assistant duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "58",
+      "image": "/dish-washing.png",
+      "title": "Restaurant Dishwasher",
+      "category": "Dishwashing",
+      "salary": "16,500/month",
+      "shift": "Evening",
+      "description": "Perform dishwashing duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "59",
+      "image": "/embroidery.png",
+      "title": "Embroidery Supervisor",
+      "category": "Embroidery",
+      "salary": "28,000/month",
+      "shift": "Rotational",
+      "description": "Perform embroidery duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "60",
+      "image": "/house-keeping.avif",
+      "title": "Facility Housekeeper",
+      "category": "House Keeping",
+      "salary": "20,000/month",
+      "shift": "Day",
+      "description": "Clean assigned areas, maintain hygiene, use cleaning supplies safely, report maintenance issues, follow schedules, and ensure neat, welcoming environments daily.",
+      "location": "Bangalore"
+    },
+    {
+      "image": "blob:http://localhost:5173/37bf03ca-a58a-4bca-99aa-13ba31bf1e49",
+      "title": "Cooking",
+      "category": "Cooking Assistant",
+      "salary": "100000",
+      "shift": "Morning",
+      "description": "Have to cook food\n",
+      "location": "Basavanagudi",
+      "id": "p8TYlWgg5WY"
+    }
+  ],
+  "cartedjobs": [
+    {
+      "id": "xAwkQHpCvyc",
+      "image": "/laundry.png",
+      "title": "Laundry Assistant",
+      "category": "Laundry",
+      "salary": "16,000/month",
+      "shift": "Morning",
+      "description": "Perform laundry duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "ODaRR9DRruI",
+      "image": "/laundry.png",
+      "title": "Laundry Assistant",
+      "category": "Laundry",
+      "salary": "16,000/month",
+      "shift": "Morning",
+      "description": "Perform laundry duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "eAv_fRL_20s",
+      "image": "/laundry.png",
+      "title": "Laundry Assistant",
+      "category": "Laundry",
+      "salary": "16,000/month",
+      "shift": "Morning",
+      "description": "Perform laundry duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "chbHi8Jp3_s",
+      "image": "/house-keeping.avif",
+      "title": "House Cleaner",
+      "category": "House Keeping",
+      "salary": "15,000/month",
+      "shift": "Morning",
+      "description": "Perform house keeping duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "6KC20VO1F7E",
+      "image": "/laundry.png",
+      "title": "Dry Cleaning Assistant",
+      "category": "Laundry",
+      "salary": "19,000/month",
+      "shift": "Day",
+      "description": "Perform laundry duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "0dB4s5ztWg8",
+      "image": "/house-keeping.avif",
+      "title": "House Cleaner",
+      "category": "House Keeping",
+      "salary": "15,000/month",
+      "shift": "Morning",
+      "description": "Perform house keeping duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "TZw3LcfOmHw",
+      "image": "/cooking-assistant.png",
+      "title": "Home Cook Assistant",
+      "category": "Cooking Assistant",
+      "salary": "19,500/month",
+      "shift": "Day",
+      "description": "Perform cooking assistant duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "r7vNONSjM9o",
+      "image": "/laundry.png",
+      "title": "Laundry Assistant",
+      "category": "Laundry",
+      "salary": "16,000/month",
+      "shift": "Morning",
+      "description": "Perform laundry duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "bHcC7YRO8U8",
+      "image": "/house-keeping.avif",
+      "title": "Office Housekeeper",
+      "category": "House Keeping",
+      "salary": "16,500/month",
+      "shift": "Day",
+      "description": "Perform house keeping duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "pEzw2XTx78I",
+      "image": "/embroidery.png",
+      "title": "Embroidery Quality Checker",
+      "category": "Embroidery",
+      "salary": "21,000/month",
+      "shift": "Morning",
+      "description": "Perform embroidery duties efficiently, follow safety procedures, maintain quality standards, report issues promptly, and support smooth daily operations.",
+      "location": "Bangalore"
+    },
+    {
+      "id": "lGQOov6RpDI",
+      "image": "/house-keeping.avif",
+      "title": "House Cleaner",
+      "category": "House Keeping",
+      "salary": "15,000/month",
+      "shift": "Morning",
+      "description": "Perform house keeping duties carefully, maintain cleanliness, follow safety rules, complete daily tasks efficiently, report issues promptly, and work professionally with the team.",
+      "location": "Bangalore"
+    }
+  ],
+  "applied-jobs": [
+    {
+      "fName": "manu",
+      "LName": "k",
+      "mail": "manu@gmail.com",
+      "Phone": "8951248982",
+      "dob": "2026-11-24",
+      "educa": "BSC",
+      "id": "MQox4Gx7D8c",
+      "status": "Rejected"
+    },
+    {
+      "fName": "man",
+      "LName": "k",
+      "mail": "manu@gmail.com",
+      "Phone": "8951248982",
+      "dob": "2026-11-24",
+      "educa": "BSC",
+      "id": "SnDBv1lC5IU",
+      "status": "Rejected"
+    },
+    {
+      "fName": "hello",
+      "LName": "hi",
+      "mail": "h@gmail.com",
+      "Phone": "7868788978",
+      "dob": "2026-11-24",
+      "educa": "hdva",
+      "id": "2hji8L2CFos",
+      "status": "Rejected"
+    },
+    {
+      "fName": "",
+      "LName": "",
+      "mail": "",
+      "Phone": "",
+      "dob": "",
+      "educa": "",
+      "id": "CiFG3mwCp2k",
+      "status": "Accepted"
+    },
+    {
+      "fName": "",
+      "LName": "",
+      "mail": "",
+      "Phone": "",
+      "dob": "",
+      "educa": "",
+      "id": "s-e53VaxFwc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
