@@ -1,9 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import './style.scss'
 import axios from 'axios'
-import { use } from 'react'
-import './style.scss'
-import { useFetcher, useNavigate } from 'react-router-dom'
 
 const Index = () => {
 
@@ -11,7 +8,7 @@ const Index = () => {
 
   let [apidata , setApidata]=useState([])
   let fetchApi=async()=>{
-    let response=await axios.get('http://https://micro-employement.onrender.com/jobs')
+    let response=await axios.get('https://micro-employement.onrender.com/jobs')
     setApidata(response.data)
   }
   useEffect(()=>{
@@ -29,9 +26,6 @@ const Index = () => {
 
   // todo : Filtering the Items According to UI (Embroidery , Cooking Ass , etc.....)
 
-  // let handelFilter=(e)=>{
-  //   console.log(e.target.innerText)
-  // }
   let [filterItems , setFilterItems] = useState([])
 
   let handelCatItems=(e)=>{
