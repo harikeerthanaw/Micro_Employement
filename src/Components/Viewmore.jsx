@@ -33,7 +33,7 @@ const ViewMore = () => {
     let handelDelet = () => {
         let bool = window.confirm("do you want to delet this product...?")
         if (bool) {
-            axios.delete(`http://localhost:4000/products/${id}`)
+            axios.delete(`http://https://micro-employement.onrender.com/products/${id}`)
             toast.success(`product is deleted`)
             navigate(`/adminportal/products`)
         } else {
@@ -44,7 +44,7 @@ const ViewMore = () => {
     let addtocart = async () => {
         let bool = window.confirm(`Do you Want to Add Product to Cart`)
         if (bool) {
-            await axios.post('http://localhost:4000/cartitems', oneproduct)
+            await axios.post('http://https://micro-employement.onrender.com/cartitems', oneproduct)
             navigate(`/userportal/cartitems`)
                         toast.success(`Item Added To Cart Successfully`)
 

@@ -10,7 +10,7 @@ const SavedJobs = () => {
  let [apidata , setApiData]= useState([])
  
   let fetchApi=async()=>{
-   let response=await axios.get(`http://localhost:4000/cartedjobs`)
+   let response=await axios.get(`http://https://micro-employement.onrender.com/cartedjobs`)
    setApiData(response.data)
   }
   useEffect(()=>{
@@ -29,7 +29,7 @@ const SavedJobs = () => {
   let handelDelete=(id)=>{
     let del=window.confirm(`Do you Want to deleted Item from Saved`)
     if(del){
-      axios.delete(`http://localhost:4000/cartedjobs/${id}`)
+      axios.delete(`http://https://micro-employement.onrender.com/cartedjobs/${id}`)
       toast.success('Job is removed from Saved' ,{autoClose:1500}) 
     }
     else{

@@ -9,7 +9,7 @@ const SeeJobs = () => {
 
     let [apiData,setApiData] = useState({})
     let fetchApi=async()=>{
-    let response=await axios.get(`http://localhost:4000/cartedjobs/${jobId}`)
+    let response=await axios.get(`http://https://micro-employement.onrender.com/cartedjobs/${jobId}`)
     setApiData(response.data)
     }
 

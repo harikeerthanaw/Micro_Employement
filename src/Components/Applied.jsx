@@ -6,7 +6,7 @@ const Applied = () => {
 
     let fetchApplications = async () => {
 
-        let response = await fetch('http://localhost:4000/applied-jobs')
+        let response = await fetch('http://https://micro-employement.onrender.com/applied-jobs')
 
         let data = await response.json()
 

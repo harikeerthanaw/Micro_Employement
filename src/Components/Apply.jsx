@@ -60,7 +60,7 @@ const Apply = () => {
         educa
       }
 
-      await axios.post('http://localhost:4000/applied-jobs', apiData)
+      await axios.post('http://https://micro-employement.onrender.com/applied-jobs', apiData)
 
       toast.success('Applied Successfully', {
         autoClose: 1500

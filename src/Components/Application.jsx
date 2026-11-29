@@ -10,7 +10,7 @@ const Application = () => {
 
     let [apidata, setApidata] = useState([])
     let fetchApi = async () => {
-        let response = await axios.get('http://localhost:4000/applied-jobs')
+        let response = await axios.get('http://https://micro-employement.onrender.com/applied-jobs')
         setApidata(response.data)
     }
     useEffect(() => {
@@ -22,7 +22,7 @@ const Application = () => {
 
     let acceptApplication = async (id) => {
 
-        await fetch(`http://localhost:4000/applied-jobs/${id}`, {
+        await fetch(`http://https://micro-employement.onrender.com/applied-jobs/${id}`, {
             method: 'PATCH',
             headers: {
                 'Content-Type': 'application/json'
@@ -39,7 +39,7 @@ const Application = () => {
 
     let rejectApplication = async (id) => {
 
-        await fetch(`http://localhost:4000/applied-jobs/${id}`, {
+        await fetch(`http://https://micro-employement.onrender.com/applied-jobs/${id}`, {
             method: 'PATCH',
             headers: {
                 'Content-Type': 'application/json'

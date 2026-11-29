@@ -17,7 +17,7 @@ const View = () => {
   let [apiData , setApiData] = useState({})
   let navigate= useNavigate()
   let fetchApi=async()=>{
-  let response=await axios.get(`http://localhost:4000/jobs/${jobsId}`)
+  let response=await axios.get(`http://https://micro-employement.onrender.com/jobs/${jobsId}`)
   setApiData(response.data)
   }
 
@@ -39,7 +39,7 @@ const View = () => {
   let handelCart=async()=>{
     let bool =window.confirm(`Do you want to Save the job`)
     if(bool){
-      await axios.post(`http://localhost:4000/cartedjobs`,apiData)
+      await axios.post(`http://https://micro-employement.onrender.com/cartedjobs`,apiData)
       toast.success(`Saved Succesfully`,{autoClose:1500})
     }
     else{

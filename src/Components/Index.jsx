@@ -11,7 +11,7 @@ const Index = () => {
 
   let [apidata , setApidata]=useState([])
   let fetchApi=async()=>{
-    let response=await axios.get('http://localhost:4000/jobs')
+    let response=await axios.get('http://https://micro-employement.onrender.com/jobs')
     setApidata(response.data)
   }
   useEffect(()=>{

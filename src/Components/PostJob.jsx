@@ -31,7 +31,7 @@ const PostJob = () => {
         e.preventDefault()
 
         try {
-            await axios.post("http://localhost:4000/jobs", job)
+            await axios.post("http://https://micro-employement.onrender.com/jobs", job)
 
             toast.success("Job Posted Successfully!")
 
